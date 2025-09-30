@@ -1,0 +1,13 @@
+:root {
+  --color-gray: #eaeaea;
+  --color-white: #fff;
+  --color-black: #000;
+  --color-item: #404040;
+}
+
+.bg-main {
+  @apply bg-[var(--color-gray)];
+}
+.bg-black {
+  @apply bg-[var(--color-black)];
+}
